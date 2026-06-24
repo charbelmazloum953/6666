@@ -1,11 +1,11 @@
 const express = require('express');
-//const cors=require("cors")
+const cors=require("cors")
 const app = express();
 
 const PORT = process.env.PORT || 3000;
 
 // Middleware
-//app.use(cors());
+app.use(cors());
 app.use(express.json());
 
 // Routes
@@ -20,9 +20,8 @@ app.get('/api/users', (req, res) => {
     { id: 1, name: 'John' },
     { id: 2, name: 'Jane' },
     { id: 3, name: 'jiji' },
-    { id: 4, name: 'rerererererer'
-        id: 5, name: 'ddadadadadadr'
-    },
+    { id: 4, name: 'rerererererer'},
+    {id: 5, name: 'ddadadadadadr'},
 
     
 
